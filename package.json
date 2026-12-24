@@ -1,0 +1,23 @@
+{
+  "name": "call-jono",
+  "version": "1.0.0",
+  "description": "Call Jono — a voice-first NPC adventure on Twilio ConversationRelay",
+  "main": "src/server.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
